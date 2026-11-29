@@ -1,0 +1,9 @@
+Employee_ID,Name,Department,Age,Salary,Experience,Annual_Salary,Salary_Category
+101,Amit,IT,25,45000,2,540000,Medium Salary
+102,Rahul,HR,28,55000,5,660000,High Salary
+103,Priya,IT,24,40000,1,480000,Low Salary
+104,Sneha,Finance,30,65000,7,780000,High Salary
+105,Vikas,HR,27,50000,4,600000,Medium Salary
+106,Neha,IT,26,48000,3,576000,Medium Salary
+107,Rohit,Finance,32,60000,8,720000,High Salary
+108,Pooja,IT,29,45000,4,540000,Medium Salary

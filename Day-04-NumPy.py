@@ -12,8 +12,6 @@ print("Dimensions:", numbers.ndim)
 
 
 # Two Dimensional Array
-import numpy as np
-
 data = np.array([
     [10, 20, 30],
     [40, 50, 60]
@@ -25,8 +23,6 @@ print("Shape:", data.shape)
 
 
 # Important NumPy Array Functions
-import numpy as np
-
 # Create arrays
 a = np.array([10, 20, 30, 40, 50])
 
@@ -48,8 +44,6 @@ print("Identity Matrix:\n", np.eye(3))
 
 
 # Array Indexing and Slicing
-import numpy as np
-
 numbers = np.array([10, 20, 30, 40, 50, 60])
 
 print("First Element:", numbers[0])
@@ -66,8 +60,6 @@ print("Updated Array:", numbers)
 
 
 # Mathematical Operations
-import numpy as np
-
 a = np.array([10, 20, 30, 40])
 b = np.array([5, 10, 15, 20])
 
@@ -79,8 +71,6 @@ print("Square:", a ** 2)
 
 
 # Statistical Functions
-import numpy as np
-
 salary = np.array([25000, 30000, 35000, 40000, 50000])
 
 print("Mean:", np.mean(salary))
@@ -93,8 +83,6 @@ print("Sum:", np.sum(salary))
 
 
 # Reshape Arrays
-import numpy as np
-
 numbers = np.arange(1, 13)
 
 matrix = numbers.reshape(3, 4)
@@ -108,8 +96,6 @@ print(matrix)
 
 # Mini Data Analytics Project
 # Project: Student Marks Analysis using NumPy
-
-import numpy as np
 
 # Student marks dataset
 marks = np.array([
