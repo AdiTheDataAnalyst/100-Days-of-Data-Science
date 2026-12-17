@@ -1,0 +1,31 @@
+Sentiment,Word_or_Phrase,Coefficient
+Negative,disappointing,1.3199873511742803
+Negative,poor,1.0195470221556633
+Negative,frustrating,0.9602211463354942
+Negative,not,0.9555132752506332
+Negative,terrible,0.9053297975012604
+Negative,extremely unhelpful,0.8736553436872119
+Negative,unhelpful,0.8736553436872119
+Negative,unhappy purchase,0.7502170493102667
+Negative,am unhappy,0.7502170493102667
+Negative,unhappy,0.7502170493102667
+Neutral,available,1.0405608215764925
+Neutral,product available,1.0405608215764925
+Neutral,product has,0.8266130985484608
+Neutral,has,0.8266130985484608
+Neutral,package,0.8032993109085157
+Neutral,three,0.7480675272088999
+Neutral,replied query,0.7312170479501157
+Neutral,query,0.7312170479501157
+Neutral,replied,0.7312170479501157
+Neutral,support replied,0.7312170479501157
+Positive,excellent,1.1949387194066008
+Positive,amazing,1.0127617498432755
+Positive,helpful,0.8897986946495051
+Positive,extremely helpful,0.8897986946495051
+Positive,happy purchase,0.7529185195224105
+Positive,happy,0.7529185195224105
+Positive,am happy,0.7529185195224105
+Positive,brilliant reliable,0.7104371322555002
+Positive,reliable,0.7104371322555002
+Positive,brilliant,0.7104371322555002
