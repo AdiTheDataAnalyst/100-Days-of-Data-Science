@@ -1,0 +1,7 @@
+Message,Predicted_Label,Spam_Probability
+Congratulations you won a free gift claim now,Spam,0.9597
+Your meeting is scheduled for tomorrow morning,Ham,0.0966
+Get a special cash reward click here,Spam,0.9474
+Please send me the project report,Ham,0.0598
+You have won a free shopping voucher,Spam,0.9282
+Your bank statement is available for download,Ham,0.1242
