@@ -1,0 +1,20 @@
+Document,Entity,Entity_Type,Start_Position,End_Position
+Resume_1,Rahul Sharma,PERSON,5,17
+Resume_1,Data,ORG,23,27
+Resume_1,3 years,DATE,41,48
+Resume_1,Infosys,ORG,81,88
+Resume_1,Pune,LOC,92,96
+Resume_1,2023,DATE,126,130
+Resume_1,7,CARDINAL,159,160
+Resume_2,Priya Verma,PERSON,5,16
+Resume_2,Python Developer,ORG,22,38
+Resume_2,TCS,ORG,60,63
+Resume_2,Mumbai,GPE,67,73
+Resume_2,4 years,DATE,87,94
+Resume_2,January 2022,DATE,140,152
+Job_Description,Microsoft,ORG,5,14
+Job_Description,Data Scientist,ORG,27,41
+Job_Description,Bangalore,PERSON,45,54
+Job_Description,2 years,DATE,83,90
+Job_Description,10,CARDINAL,132,134
+Job_Description,30 December 2026,DATE,183,199
