@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,0.849
+Precision,0.8750107452935614
+Recall,0.81432
+F1 Score,0.8435751875025899
+Test Loss,0.3448379635810852

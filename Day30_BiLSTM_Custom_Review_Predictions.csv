@@ -1,0 +1,9 @@
+Review,Predicted_Sentiment,Positive_Probability,Confidence
+this movie was fantastic and absolutely wonderful,Positive,0.8363,0.8363
+the film was boring and very disappointing,Negative,0.1693,0.8307
+i loved the acting and the story was amazing,Positive,0.7716,0.7716
+the movie was terrible and i hated it,Negative,0.279,0.721
+an excellent film with brilliant performances,Positive,0.8907,0.8907
+the story was weak and the acting was bad,Negative,0.066,0.934
+a wonderful movie with great direction,Positive,0.8718,0.8718
+i did not enjoy this film at all,Positive,0.5994,0.5994
