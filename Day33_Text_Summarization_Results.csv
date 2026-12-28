@@ -1,0 +1,42 @@
+Article_ID,Article,Summary,Original_Word_Count,Summary_Word_Count,Compression_Percentage
+1,"
+    Artificial intelligence is transforming the healthcare industry.
+    Hospitals are using AI to analyze medical images, support doctors,
+    improve patient monitoring, and identify potential diseases.
+    AI-powered systems help healthcare professionals make faster decisions.
+    Technology is also improving medical research and patient services.
+    ","Hospitals are using AI to analyze medical images, support doctors,
+    improve patient monitoring, and identify potential diseases. AI-powered systems help healthcare professionals make faster decisions.",41,25,39.02
+2,"
+    Data science is an important field in modern business.
+    Companies use data science to analyze customer behavior,
+    understand market trends, and improve business decisions.
+    Python, SQL, and Power BI are popular tools for data analysis.
+    Data analysts convert raw information into useful insights.
+    ","Companies use data science to analyze customer behavior,
+    understand market trends, and improve business decisions. Python, SQL, and Power BI are popular tools for data analysis.",43,26,39.53
+3,"
+    Electric vehicles are becoming popular around the world.
+    These vehicles use electric motors instead of traditional engines.
+    Electric vehicles can reduce fuel consumption and pollution.
+    Charging infrastructure and battery technology are important
+    for the growth of electric vehicle adoption.
+    ","These vehicles use electric motors instead of traditional engines. Charging infrastructure and battery technology are important
+    for the growth of electric vehicle adoption.",39,23,41.03
+4,"
+    Education plays an important role in personal development.
+    Online learning platforms allow students to access courses
+    from different locations. Digital education provides flexibility
+    and supports independent learning. Technology is changing
+    how teachers and students communicate and share knowledge.
+    ","Online learning platforms allow students to access courses
+    from different locations. Technology is changing
+    how teachers and students communicate and share knowledge.",38,22,42.11
+5,"
+    Cybersecurity protects computers, networks, and digital information.
+    Organizations use security systems to prevent cyber attacks.
+    Strong passwords, encryption, and regular software updates
+    help protect sensitive information. Cybersecurity awareness
+    is important for individuals and businesses.
+    ","Organizations use security systems to prevent cyber attacks. Strong passwords, encryption, and regular software updates
+    help protect sensitive information.",34,19,44.12
